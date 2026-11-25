@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f3ecd9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f1320" media="(prefers-color-scheme: dark)" />
+  <title>Felipe Brugués</title>
+  <meta name="description" content="Felipe Brugués is an Assistant Professor at ITAM working on industrial organization, finance, development economics, and political economy." />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=IBM+Plex+Mono&display=swap" rel="stylesheet" />
+  <style>
+    :root { --paper:#f3ecd9; --ink:#0f1320; --mute:#5f6274; --line:1px solid var(--ink); --px:clamp(16px,3vw,40px); }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper:#0f1320; --ink:#f3ecd9; --mute:#9a9caa; }
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { background:var(--paper); }
+    body { font-family:Archivo,sans-serif; color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased; min-height:100vh; max-width:1400px; margin:0 auto; }
+    a { color:inherit; text-decoration:underline 1px; text-underline-offset:3px; }
+    a:hover { text-decoration-thickness:2px; }
+    :focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+    .mono { font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.04em; text-transform:uppercase; }
+
+    header { border-bottom:var(--line); }
+    h1 { font-weight:800; text-transform:uppercase; letter-spacing:-.035em; line-height:.86; font-size:clamp(56px,10vw,140px);
+         padding:clamp(24px,4vw,56px) var(--px) clamp(20px,3vw,40px); word-break:keep-all; }
+    h1 .dot { display:inline-block; width:.17em; height:.17em; border-radius:50%; background:#1f4fe0; margin-left:.05em; vertical-align:baseline; }
+    .strip { border-top:var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 32px; padding:12px var(--px); color:var(--mute); }
+    .strip a { text-decoration:none; }
+    .strip a:hover { color:var(--ink); text-decoration:underline 1px; }
+
+    .grid2 { display:grid; grid-template-columns:1fr 1fr; border-bottom:var(--line); }
+    .cell { padding:clamp(20px,3vw,36px) var(--px); }
+    .cell + .cell { border-left:var(--line); }
+    .cell .mono { color:var(--mute); display:block; margin-bottom:14px; }
+    .cell p { font-size:15px; line-height:1.65; max-width:52ch; }
+    .cell p + p { margin-top:12px; }
+    .intro { border-bottom:var(--line); }
+    .intro p { max-width:68ch; }
+
+    .label-row { border-bottom:var(--line); padding:12px var(--px); color:var(--mute); }
+
+    .paper { border-bottom:var(--line); }
+    .paper summary, .paper .static { list-style:none; display:grid; grid-template-columns:1fr auto; gap:8px 40px; align-items:baseline;
+      padding:clamp(20px,3vw,32px) var(--px); transition:background 120ms linear, color 120ms linear; }
+    .paper summary { cursor:pointer; }
+    .paper summary::-webkit-details-marker { display:none; }
+    .paper summary:hover, .paper[open] summary, a.paper:hover .static { background:var(--ink); color:var(--paper); }
+    .paper summary:hover .mono, .paper[open] summary .mono, a.paper:hover .static .mono { color:var(--paper); }
+    a.paper { display:block; text-decoration:none; }
+    @media (prefers-reduced-motion: reduce) { .paper summary, .paper .static { transition:none; } }
+    .ptitle { font-family:Newsreader,serif; font-weight:500; font-size:clamp(22px,3vw,32px); line-height:1.2; letter-spacing:-.01em; }
+    .pmeta { color:var(--mute); text-align:right; }
+    .pbody { padding:0 var(--px) clamp(24px,3vw,36px); border-top:var(--line); }
+    .pbody .authors { padding-top:20px; font-size:14px; }
+    .pbody .abstract { font-family:Newsreader,serif; font-size:17px; line-height:1.6; max-width:68ch; margin-top:14px; }
+    .pbody .links { margin-top:18px; font-size:15px; }
+    .pbody .links a { margin-right:24px; }
+
+    footer { display:grid; grid-template-columns:1fr 1fr; }
+    footer .cell p { font-size:15px; }
+    footer .cell p.big-mail { font-size:clamp(16px,2.2vw,22px); font-weight:600; letter-spacing:-.01em; word-break:break-all; }
+    .colophon { border-top:var(--line); padding:12px var(--px); color:var(--mute); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 32px; }
+
+    @media (max-width:720px) {
+      .grid2, footer { grid-template-columns:1fr; }
+      .cell + .cell { border-left:none; border-top:var(--line); }
+      .paper summary, .paper .static { grid-template-columns:1fr; }
+      .pmeta { text-align:left; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Felipe<br>Brugués<span class="dot" aria-hidden="true"></span></h1>
+  <div class="strip mono">
+    <span>Economist</span>
+    <span>IO · Finance · Development · Political Economy</span>
+    <span>Mexico City</span>
+    <a href="index.html">Full site →</a>
+  </div>
+</header>
+
+<section class="grid2">
+  <div class="cell">
+    <span class="mono">Now</span>
+    <p>Assistant Professor at the Business School of the Instituto Tecnológico Autónomo de México (ITAM). I study how firms behave in weak institutional environments, at the intersection of industrial organization, finance, development economics, and political economy.</p>
+    <p>Starting July 2027, Assistant Professor of Economics at the University of Toronto.</p>
+  </div>
+  <div class="cell">
+    <span class="mono">Before</span>
+    <p>Postdoctoral Researcher at Universitat Pompeu Fabra, 2021–2022.</p>
+    <p>PhD in Economics, Brown University, 2021. Advisors: Jesse Shapiro, Rafael La Porta, Neil Thakral.</p>
+  </div>
+</section>
+
+<div class="label-row mono">Publications</div>
+
+<details class="paper">
+  <summary><span class="ptitle">Taxation when markets are not competitive: evidence from a loan tax</span><span class="pmeta mono">J. Polit. Econ. · Cond. accepted</span></summary>
+  <div class="pbody">
+    <p class="authors">with <a href="https://www.rebeccadesimone.com" target="_blank" rel="noopener">Rebecca De Simone</a></p>
+    <p class="abstract">Using Ecuador's unanticipated 2014 loan tax, we reject Bertrand-Nash pricing: banks substantially internalize rivals' profits, so competitive assumptions overstate the tax's excess burden.</p>
+    <p class="links"><a href="https://fbrugues.github.io/files/papers/taxation.pdf" target="_blank" rel="noopener">Paper</a><a href="https://fbrugues.github.io/files/papers/taxation_appendix.pdf" target="_blank" rel="noopener">Online appendix</a><a href="https://worldbank.scene7.com/s7viewers/html5/VideoViewer.html?asset=worldbankprod/PFC14-Brugues&config=worldbankprod/WB-Standard-Player-1&serverUrl=https://worldbank.scene7.com/is/image/&contenturl=https://worldbank.scene7.com/is/content/&posterimage=&videoserverurl=https://worldbank.scene7.com/is/content" target="_blank" rel="noopener">Video (World Bank)</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">Take the goods and run: contracting frictions and market power in supply chains</span><span class="pmeta mono">Am. Econ. Rev. · 2026</span></summary>
+  <div class="pbody">
+    <p class="abstract">A dynamic model of self-enforced relational contracts when sellers hold market power and courts cannot enforce agreements. Using transaction-level Ecuadorian manufacturing data, I find bilateral trade starts inefficiently low and converges toward efficiency over time.</p>
+    <p class="links"><a href="https://www.aeaweb.org/articles?id=10.1257/aer.20230264" target="_blank" rel="noopener">Journal</a><a href="https://fbrugues.github.io/files/papers/contracts_main.pdf" target="_blank" rel="noopener">Pre-print</a><a href="https://fbrugues.github.io/files/papers/contracts_online_appendix.pdf" target="_blank" rel="noopener">Online appendix</a><a href="https://www.youtube.com/watch?v=cJJMbX8VgQs" target="_blank" rel="noopener">Video (IGC-Stanford)</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">The impact of NAFTA on prices and competition: evidence from Mexican manufacturing plants</span><span class="pmeta mono">J. Int. Econ. · 2025</span></summary>
+  <div class="pbody">
+    <p class="authors">with <a href="https://sites.google.com/view/ayumukenkikkawa/home" target="_blank" rel="noopener">Ken Kikkawa</a>, <a href="https://sites.google.com/site/meiyecon/home" target="_blank" rel="noopener">Yuan Mei</a> and <a href="https://sites.google.com/view/probless/home" target="_blank" rel="noopener">Pablo Robles</a></p>
+    <p class="abstract">Decomposing NAFTA price changes into markup and marginal-cost components. Domestically-sold goods fell in price as competition rose; exported goods saw markups edge up.</p>
+    <p class="links"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0022199625000418" target="_blank" rel="noopener">Journal</a><a href="https://fbrugues.github.io/files/papers/nafta.pdf" target="_blank" rel="noopener">Pre-print</a><a href="https://fbrugues.github.io/files/papers/nafta_onlineapp.pdf" target="_blank" rel="noopener">Online appendix</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">Political connections and misallocation of procurement contracts: evidence from Ecuador</span><span class="pmeta mono">J. Dev. Econ. · 2024</span></summary>
+  <div class="pbody">
+    <p class="authors">with <a href="https://sites.google.com/view/javierbrugues/" target="_blank" rel="noopener">Javier Brugués</a> and <a href="https://www.samuelegiambra.com/" target="_blank" rel="noopener">Samuele Giambra</a></p>
+    <p class="abstract">Firms with shareholder ties to the bureaucracy win more government contracts. A sufficient statistic estimates welfare losses of 2–6% of procurement budgets.</p>
+    <p class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304387824000452" target="_blank" rel="noopener">Journal</a><a href="https://fbrugues.github.io/files/papers/polcon.pdf" target="_blank" rel="noopener">Pre-print</a><a href="https://youtu.be/L01ut6Q-9WE?t=2782" target="_blank" rel="noopener">Video (CEPR-STEG)</a><a href="https://www.eltelegrafo.com.ec/noticias/economia/4/corrupcion-obras-publicas" target="_blank" rel="noopener">Media (El Telégrafo)</a></p>
+  </div>
+</details>
+
+<div class="label-row mono">Working papers</div>
+
+<details class="paper">
+  <summary><span class="ptitle">Bank market power and credit allocation</span><span class="pmeta mono">Working paper</span></summary>
+  <div class="pbody">
+    <p class="authors">with <a href="https://www.rebeccadesimone.com" target="_blank" rel="noopener">Rebecca De Simone</a> and <a href="https://sites.google.com/site/priitjeenas/" target="_blank" rel="noopener">Priit Jeenas</a></p>
+    <p class="abstract">About 26% of loan markups stem from joint profit maximization rather than competitive pricing. Distortions are largest for small, young firms and new lending relationships.</p>
+  </div>
+</details>
+
+<div class="label-row mono">Work in progress</div>
+
+<div class="paper"><div class="static"><span class="ptitle">Disciplining bank screening with dynamic incentives: evidence from Colombian credit guarantees</span><span class="pmeta mono">with De Simone, Nguyen &amp; Velez</span></div></div>
+<div class="paper"><div class="static"><span class="ptitle">Collateral, enforcement and credit expansion</span><span class="pmeta mono">with De Simone, Nguyen &amp; Velez</span></div></div>
+<div class="paper"><div class="static"><span class="ptitle">Quality standards, college market power, and the allocation of human capital</span><span class="pmeta mono">with Armona, De Simone &amp; Otero</span></div></div>
+<div class="paper"><div class="static"><span class="ptitle">Bureaucratic hierarchies and nepotism</span><span class="pmeta mono">with Riaño &amp; Rosales</span></div></div>
+
+<div class="label-row mono">Studio practice</div>
+
+<section class="cell intro">
+  <p>Outside economics, I keep an amateur visual art practice. I enjoy working with ceramics, sculpture, installation, robotics, and sound, often using data and computational techniques to explore the political economy of the Americas. My work has been shown in galleries and biennales across the Americas and supported by arts grants.</p>
+</section>
+
+<details class="paper">
+  <summary><span class="ptitle">Solo exhibition at Galería Q</span><span class="pmeta mono">Quito · 2027</span></summary>
+  <div class="pbody">
+    <p class="authors">with Departamento de Análisis y Tratamiento Avanzado · Juan Carlos León &amp; Valentín Jadot</p>
+    <p class="abstract">Project details coming soon.</p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">Sound piece at Museo Jumex</span><span class="pmeta mono">Mexico City · 2026</span></summary>
+  <div class="pbody">
+    <p class="authors">with Departamento de Análisis y Tratamiento Avanzado · Juan Carlos León &amp; Valentín Jadot</p>
+    <p class="abstract">Ambient sound piece made from audio samples of Andean curative plants, with some animal guests. The piece accompanies a reading by Juan Carlos León.</p>
+    <p class="links"><a href="assets/audio/jumex.m4a" target="_blank" rel="noopener">Listen</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">The White House · Multimedia Art Biennale, CAC</span><span class="pmeta mono">Quito · 2025</span></summary>
+  <div class="pbody">
+    <p class="authors">with Departamento de Análisis y Tratamiento Avanzado · Juan Carlos León &amp; Valentín Jadot</p>
+    <p class="abstract">An automated installation on state violence against migrants. As visitors enter, facial-recognition algorithms, echoing the surveillance tools of Palantir and Babel Street, profile and track them, sorting bodies into a space divided between white and non-white. A robotic arm, fitted with an ICE-style air marker, sequentially targets and expels 21,744 orange dots across the room (one for each person removed from the country every month), mapping separated lives and leaving accumulated physical traces on the floor.</p>
+    <p class="links"><a href="assets/video/whitehouse.mp4" target="_blank" rel="noopener">Watch</a><a href="art.html">Images</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">Economic agendas to (get rich and) stop worrying about the future · Future | Money</span><span class="pmeta mono">San José · 2023</span></summary>
+  <div class="pbody">
+    <p class="authors">with Juan Carlos León &amp; Ana Rodríguez</p>
+    <p class="abstract">Uses state-of-the-art computational economics to simulate the counterfactual outcomes of pop-motivational financial advice. The recipes promised by best-selling self-help and personal-finance literature are tested inside an economic model: if everyone followed them, where would we end up? The resulting data is encoded into clay vessels, 3D-printed layer by layer: asking whether these formulas could ever deliver financial inclusion for all.</p>
+    <p class="links"><a href="assets/video/resimulate.mp4" target="_blank" rel="noopener">Watch</a><a href="art.html">Images</a></p>
+  </div>
+</details>
+
+<details class="paper">
+  <summary><span class="ptitle">Binaries · List Gallery</span><span class="pmeta mono">Providence · 2017</span></summary>
+  <div class="pbody">
+    <p class="authors">with Andrea García</p>
+    <p class="abstract">Democracies can collapse quickly. An installation and sound piece that traces the evolution of Rafael Correa's political speech (2007–2016) through machine learning, carving his words into five high-impact polycarbonate anti-riot shields; the same shields once raised against environmental activists and indigenous communities. At a distance, Correa's words dissolve into an ethereal mix: a dream, or a nightmare?</p>
+    <p class="links"><a href="assets/audio/binaries.m4a" target="_blank" rel="noopener">Listen</a><a href="art.html">Images</a></p>
+  </div>
+</details>
+
+<div class="label-row mono">Electronic music · with friends, on synthesizers and behind the decks</div>
+
+<a class="paper" href="assets/audio/wawa-de-awa.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">AWAWA · Wawa con Awa</span><span class="pmeta mono">2023 ↗</span></div></a>
+<a class="paper" href="assets/audio/brota-de-awa.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">AWAWA · Brota</span><span class="pmeta mono">2023 ↗</span></div></a>
+<a class="paper" href="assets/audio/propaga-awa.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">AWAWA · Propaga</span><span class="pmeta mono">2023 ↗</span></div></a>
+<a class="paper" href="assets/audio/sms-ssns.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">SMS · SSNS</span><span class="pmeta mono">2020 ↗</span></div></a>
+<a class="paper" href="assets/audio/sms-4.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">SMS · 4</span><span class="pmeta mono">2020 ↗</span></div></a>
+<a class="paper" href="assets/audio/sms-ssh.mp3" target="_blank" rel="noopener"><div class="static"><span class="ptitle">SMS · SSH</span><span class="pmeta mono">2020 ↗</span></div></a>
+<a class="paper" href="https://soundcloud.com/lxguagua/livestream-ear-catcher-dj-academy-uio-ecuador" target="_blank" rel="noopener"><div class="static"><span class="ptitle">lx.guagua · live @ Ear Catcher (DJ set)</span><span class="pmeta mono">2018 ↗</span></div></a>
+<a class="paper" href="https://soundcloud.com/fefe_92/covfefe-ii" target="_blank" rel="noopener"><div class="static"><span class="ptitle">fefe · covfefe II (DJ set)</span><span class="pmeta mono">2018 ↗</span></div></a>
+<a class="paper" href="https://soundcloud.com/trip-n-mishki/nonfatyogurt-machete" target="_blank" rel="noopener"><div class="static"><span class="ptitle">Nonfatyogurt · Machete</span><span class="pmeta mono">2017 ↗</span></div></a>
+<a class="paper" href="https://soundcloud.com/trip-n-mishki/serenity-now-tnfy" target="_blank" rel="noopener"><div class="static"><span class="ptitle">Nonfatyogurt · Serenity Now</span><span class="pmeta mono">2016 ↗</span></div></a>
+
+<div class="label-row mono">Art grants &amp; awards</div>
+
+<div class="paper"><div class="static"><span class="ptitle">BUAM · 4th place, selected out of 100+ artworks</span><span class="pmeta mono">2025</span></div></div>
+<div class="paper"><div class="static"><span class="ptitle">Interledger · Arts and Culture Grant</span><span class="pmeta mono">2023</span></div></div>
+<div class="paper"><div class="static"><span class="ptitle">Brown Arts Initiative · Student Grant</span><span class="pmeta mono">2017</span></div></div>
+
+<footer>
+  <div class="cell">
+    <span class="mono">Contact</span>
+    <p class="big-mail"><a href="mailto:felipe.brugues@itam.mx">felipe.brugues@itam.mx</a></p>
+  </div>
+  <div class="cell">
+    <span class="mono">Documents</span>
+    <p><a href="https://fbrugues.github.io/files/cv/cv.pdf?v=2026-11" target="_blank" rel="noopener">Curriculum vitae (PDF)</a></p>
+    <p><a href="index.html">Full site</a></p>
+  </div>
+</footer>
+<div class="colophon mono">
+  <span>© <span id="yr">2026</span> Felipe Brugués</span>
+  <span>Set in Archivo, Newsreader &amp; IBM Plex Mono</span>
+</div>
+
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
+</body>
+</html>
